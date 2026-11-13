@@ -1,4 +1,25 @@
-# 🗂️ Shmup Game - Asset List
+
+# 🗂️ [Game Title] - Asset Inventory
+
+This page documents the assets used throughout the game project. It serves as a central inventory for tracking asset sources, creators, usage rights, dependencies, and team responsibilities.
+
+Assets may include art, animation, audio, fonts, textures, materials, models, prefabs, plugins, packages, and other resources used in the project.
+
+>If the inventory becomes too large, organize assets into separate pages by category to keep documentation manageable.
+
+> [!IMPORTANT]
+> **Asset Documentation Requirements**
+>
+> - Document third-party assets and asset collections used in your project, including their original sources and usage rights.
+> - Document original assets created by team members, identifying their creators and responsible team members.
+> - Group related assets into collections or asset packs when individual records are unnecessary.
+> - Document important prefab, plugin, and system dependencies.
+> - Verify that assets are permitted for use in the project and comply with their associated licenses.
+> - Keep this inventory updated as new assets are introduced or existing assets are modified.
+>
+> The goal is to maintain a clear record of where project assets came from, who is responsible for them, and what is required to use and maintain them.
+
+
 
 ## Unity Packages
 
@@ -64,25 +85,28 @@
 | **Approval Status** | Approved |
 | **Notes** | Display font with a bold, comic-book aesthetic. Best suited to short headings and emphasis rather than long passages of body text. Include the OFL license with redistributed font files where required. |
 
+
 ---
 
-### Asset Table Template
+### Asset Record Template
 
 | Name | Details |
-|--------|-------------|
-| **Asset File Name** | File name following the asset naming **naming conventions** |
-| **Asset Image** | Thumbnail or screenshot of the asset (if applicable) |
-| **Asset Type** | Art / Audio / Plugin / Package / Other |
-| **Format** | File type (PNG, MP3, FBX, PSD, etc.) |
-| **Source / Origin** | Created in-house, purchased, or free |
-| **Creator / Composer** | Individual or company who created the asset |
-| **URL / Reference** | Link to external asset or repository |
-| **License / Usage Rights** | Commercial, personal, royalty-free, etc. |
-| **Intended Use** | Level, UI, character, sound effect, background music, etc. |
-| **Status** | Placeholder, in-progress, final |
-| **Team Member Responsible** | Who owns or manages the asset in the project |
-| **Date Added / Updated** | When the asset was first added or last updated |
-| **Version Number** | Version of the asset for iterative updates (e.g., v1, v2) |
-| **Dependencies** | Any dependencies, e.g., specific shader, plugin, or script |
-| **Approval Status** | Reviewed or approved by art lead or director, if applicable |
-| **Notes** | Any extra info (modifications, resolution, loopable, etc.) |
+|---|---|
+| **Asset Name** | [Descriptive name of the asset or asset collection.] |
+| **Asset File Name** | [Original filename, folder name, package name, or relevant Unity asset name.] |
+| **Asset Image** | [Thumbnail, screenshot, or visual reference, if applicable.] |
+| **Asset Type** | [Art / Audio / Animation / Font / Plugin / Package / Prefab / System / Other.] |
+| **Format** | [File format, such as PNG, JPG, FBX, WAV, MP3, TTF, Unity Package, etc.] |
+| **Source / Origin** | [Created in-house, purchased, downloaded, commissioned, or provided.] |
+| **Creator / Source** | [Original creator, artist, composer, studio, publisher, or source.] |
+| **URL / Reference** | [Link to the original asset, marketplace listing, repository, or creator.] |
+| **License / Usage Rights** | [License type or usage permissions, including any relevant restrictions.] |
+| **Intended Use** | [Describe where and how the asset is used in the game.] |
+| **Team Member Responsible** | [Name of the team member responsible for managing or maintaining the asset.] |
+| **Date Added / Updated** | [Date the asset was added or last updated.] |
+| **Version Number** | [Asset version, if applicable.] |
+| **Dependencies** | [Required packages, plugins, scripts, shaders, or other dependencies. Enter N/A if none.] |
+| **Status** | [Planned / In Progress / Final / Deprecated.] |
+| **Approval Status** | [Pending Review / Approved / Restricted / Not Applicable.] |
+| **Notes** | [Additional information, modifications, attribution requirements, technical considerations, or other relevant details.] |
+
