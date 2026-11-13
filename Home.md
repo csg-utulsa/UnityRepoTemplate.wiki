@@ -41,7 +41,7 @@ This wiki serves as the central documentation hub for the game project. It bring
 Use the sidebar to explore the different aspects of the project.
  - **Game Concept & Vision:** Documentation describing the game's original concept, creative direction, vision, intended audience, and overall player experience.
 - **Game Design:** Documentation covering the gameplay experience, including mechanics, systems, rules, levels, characters, narrative, and user interface design.
-- **Technical Design:**Documentation covering the technical implementation of the game, including architecture, programming systems, tools, frameworks, and development workflows.
+- **Technical Design:** Documentation covering the technical implementation of the game, including architecture, programming systems, tools, frameworks, and development workflows.
 - **Art & Audio:** Documentation describing the game's visual identity, art direction, characters, environments, animation, music, and sound design.
 - **Production & Development:** Documentation tracking the development process, including team responsibilities, milestones, tasks, decisions, and project progress.
 
