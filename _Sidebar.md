@@ -54,16 +54,14 @@
   - [Color Palette](Color-Palette)
   - [Key Assets](Key-Assets)
   - [Characters](Characters)
-  - [Enviorments](Enivorments)
+  - [Environments](Environments)
   - [Color & Lighting](Color-Lights)
   - [Animation & Effects](Animation-Effects)
-
 - [User Experience Brief](UX-Brief)
   - [Interaction & Feedback](Interactions-Feedback)
   - [Typography](Typography)
   - [Layout Grids](Layout-Grids)
   - [Usage](Usage)
-
 - [Audio Brief](Audio-Brief)
   - [Audio Technical Notes](Audio-Technical-Notes)
   - [Audio Game Atmosphere](Audio-Game-Atmosphere)
@@ -75,7 +73,7 @@
 
 #### 📊 Production & Management
 - [Deliverables](Deliverables)
-- [Asset Inventory](Asset-List) 
+- [Asset Inventory](Asset-Inventory) 
   - [Art Assets](Art-Assets) 
   - [Audio Assets](Audio-Assets) 
   - [Other Assets](Other-Assets) 
