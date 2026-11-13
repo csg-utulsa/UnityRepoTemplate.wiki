@@ -36,9 +36,6 @@
 ### 🎨 Creative Direction & Style Guides
 - [Art Brief](Art-Brief)
   - [Art Technical Notes](Art-Technical-Notes)
-  - [Game Atmosphere](Game-Atmosphere)
-  - [Color Palette](Color-Palette)
-  - [Key Assets](Key-Assets)
   - [Characters](Characters)
   - [Environments](Environments)
   - [Color & Lighting](Color-Lights)
