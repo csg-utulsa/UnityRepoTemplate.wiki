@@ -1,72 +1,88 @@
-# 📝 SHMUP Game - Game Brief
 
-> [!Note]
-> This Game Brief is an extension of the **[Concept Document](Concept-Document)**. Review the Concept Document and **[Player Persona(s)](Player-Persona)** before beginning development.
+# 📝 [Game Title] - Game Brief
+
+> [!NOTE]
+> This Game Brief is an extension of the **[Concept Document](Concept-Document)**. Review the Concept Document and **[Player Persona(s)](Player-Persona)** before defining the game's requirements.
+>
+> The Game Brief translates the game's concept and intended player experience into a more concrete description of what will be developed. It establishes the scope, required features, gameplay expectations, controls, and overall game flow.
 
 ## Game Level Requirements
 
-The prototype consists of **one playable level** designed around a timed survival run that provides approximately **1–2 minutes of fast-paced arcade gameplay**.
+Describe the playable experience that will be developed. Establish the scope of the game, including the number of levels, expected gameplay duration, primary objectives, and required player interactions.
 
-The level will:
+The game will:
 
-* Introduce responsive player movement, directional shooting, and tactical cover positioning.
-* Feature a **2-Minute Round Timer** that counts down to victory during active play.
-* Present waves of enemies with distinct attack and movement patterns.
-* Provide interactive pickups (health, ammo) to reward positioning and resource management.
-* Feature physical environmental cover that blocks or absorbs incoming projectiles.
-* Display high-contrast HUD feedback for score, high score, remaining time, player health, and ammo levels.
-* Track and persist the **High Score** across playthroughs.
-* Establish clear completion states: **Victory** (surviving until the timer reaches 0:00) or **Defeat** (player health reaches zero before time expires).
-* Transition to an End Scene displaying final score performance alongside the saved High Score.
+* **[Requirement 1]:** [Describe a required gameplay feature, mechanic, or player interaction.]
+* **[Requirement 2]:** [Describe a required gameplay feature, mechanic, or player interaction.]
+* **[Requirement 3]:** [Describe a required gameplay feature, mechanic, or player interaction.]
+* **[Requirement 4]:** [Describe a required gameplay feature, mechanic, or player interaction.]
+* **[Requirement 5]:** [Describe a required gameplay feature, mechanic, or player interaction.]
+* **[Requirement 6]:** [Describe required user interface elements, feedback, or information displayed to the player.]
+* **[Requirement 7]:** [Describe how the game tracks, saves, or manages relevant player progress or performance.]
+* **[Requirement 8]:** [Describe the conditions for completing, winning, or losing the game.]
+* **[Requirement 9]:** [Describe how the game communicates completion and transitions between gameplay states or scenes.]
+
+Requirements should describe observable gameplay features and expected behavior rather than implementation details alone. Include enough information to establish what the finished prototype must accomplish.
 
 ## Game Objects
 
-The level will contain interactive objects and systems that support the core action gameplay loop.
+Identify the primary game objects, interactive elements, and supporting systems required to deliver the intended gameplay experience.
 
 | Object Type | Purpose |
 |---|---|
-| Player | Provides responsive movement, shooting capabilities, health tracking, and collision detection. |
-| Projectiles | Spawn from an object pool and move in the firing direction. Player and enemy projectiles interact with other objects through collision or trigger detection. |
-| Enemies | Spawn periodically, move along defined trajectories, fire projectiles, and award points when destroyed. |
-| Pickups / Interactables | Restore player health or replenish ammunition when collected by the player. |
-| Environmental Cover | Uses physics and collisions to block, absorb, or deflect incoming player and enemy fire. |
-| Game Manager | Manages the round timer, calculates score, updates and persists the High Score, tracks player state, and triggers scene transitions. |
-| UI / HUD Manager | Communicates with game systems to display live score, high score, countdown timer, health bar, ammo count, and hit feedback. |
+| **[Object / System 1]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
+| **[Object / System 2]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
+| **[Object / System 3]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
+| **[Object / System 4]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
+| **[Object / System 5]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
+| **[Object / System 6]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
 
-Specific objects, behaviors, and visual presentation may be adapted to support the game's premise, theme, and intended player experience, provided all required mechanics and technical systems are implemented.
+Specific objects, behaviors, and visual presentation may be adapted to support the game's premise, theme, and intended player experience, provided all required gameplay features and technical systems are implemented.
 
 ## Game Controls
 
-The game will utilize the provided **Player Controller** framework using the **Unity New Input System**.
+Describe how players interact with the game. Identify the input devices and controls required to perform the primary gameplay actions.
 
 | Action | Input |
 |---|---|
-| Move | **WASD** / **Arrow Keys** / **Left Stick** |
-| Fire Projectile | **Spacebar** / **Left Mouse Click** / **South Gamepad Button** |
-| Pause / Menu | **Escape** / **P** |
+| **[Action 1]** | [Keyboard / Mouse / Gamepad input] |
+| **[Action 2]** | [Keyboard / Mouse / Gamepad input] |
+| **[Action 3]** | [Keyboard / Mouse / Gamepad input] |
+| **[Action 4]** | [Keyboard / Mouse / Gamepad input] |
 
-Controls must feel immediate and responsive, with player movement constrained within the screen boundaries.
+Controls should be intuitive, consistent, and responsive. Describe any additional control requirements, restrictions, or expected behaviors that are important to the gameplay experience.
 
 ## Game Flow
 
 ### Scene Flow
 
-The project consists of three distinct scenes:
+Describe the scenes required for the game and how they contribute to the overall player experience.
 
 | Scene | Purpose |
 |---|---|
-| **Main Menu** | Provides game start options, control instructions, and displays the current overall High Score. The Main Menu is provided as a package and must be included in the project. |
-| **Level 01** | Contains the 2-minute timed playable SHMUP action run. |
-| **End Scene** | Displays the final round score, saved High Score, whether a new High Score was set, the game outcome (Victory / Defeat), and options to restart or return to the Main Menu. |
+| **[Scene 1]** | [Describe the scene's purpose, functionality, and available player interactions.] |
+| **[Scene 2]** | [Describe the scene's purpose, functionality, and available player interactions.] |
+| **[Scene 3]** | [Describe the scene's purpose, functionality, and available player interactions.] |
 
-> [!Note]
-> The **Main Menu** will be provided as a package. Its design and functionality are outside the scope of this Game Design Challenge.
+> [!NOTE]
+> Document any provided scenes, packages, frameworks, or other resources that must be incorporated into the project. Clearly identify any supplied components whose design or functionality falls outside the scope of the development requirements.
 
 ### Gameplay Flow
 
-1. **Deploy:** The player enters Level 01 with full health, initial ammunition, and a running 2-minute round timer.
-2. **Engage & Dodge:** Enemies spawn through the Object Pooler. The player navigates the play area, dodges attacks, and fires back to build their score.
-3. **Take Cover:** The player uses environmental physics obstacles to block incoming projectile attacks.
-4. **Resupply:** The player collects health and ammunition pickups spawned by destroyed enemies or periodic timers.
-5. **Score & Survive:** The player defeats enemy waves to build their score while managing health before time expires.
-6. **Resolve:** The Game Manager detects the timer reaching zero (Victory) or player health reaching zero (Defeat), updates the High Score record, and transitions to the End Scene.
+Describe the sequence of events and player interactions that make up the primary gameplay experience, from starting the game through completing or ending a play session.
+
+1. **[Stage 1]:** [Describe how the gameplay experience begins and what the player encounters.]
+2. **[Stage 2]:** [Describe the player's primary actions and interactions.]
+3. **[Stage 3]:** [Describe how the player progresses through the gameplay experience.]
+4. **[Stage 4]:** [Describe any additional challenges, interactions, or gameplay events.]
+5. **[Stage 5]:** [Describe how the player reaches the game's primary objective or completion conditions.]
+6. **[Stage 6]:** [Describe how the game resolves the experience, communicates the outcome, and transitions to the next state or scene.]
+
+---
+
+> [!TIP]
+> **Game Brief Guidelines**
+>
+> The Game Brief establishes what the development team is expected to build. Requirements should be specific enough that someone can understand the expected functionality and determine whether it has been implemented successfully.
+>
+> Keep this document focused on the scope and expected behavior of the game. Detailed explanations of individual mechanics, systems, object behaviors, and technical implementations should be documented in their respective wiki sections.
