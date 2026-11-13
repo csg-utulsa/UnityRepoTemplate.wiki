@@ -1,6 +1,5 @@
-# 📋 PLAYTEST 
-
-This critique form uses the **PLAYER Framework** to organize the evaluation of a game from six complementary design perspectives. The framework begins with six deeper questions about the player’s experience. Each question is then broken into specific categories that can be evaluated during play.
+# 📋 PLAYTEST SURVEY
+All games will be evaluated using the **Playtest Survey**, which uses the **PLAYER Framework** to assess both the game and the experience it creates for players. The survey covers six complementary perspectives of game design and player experience, with questions designed to evaluate different aspects of gameplay, systems, interactions, and overall player experience. It provides a consistent framework for collecting player feedback and identifying areas for improvement throughout development.
 
 | **Layer**                     | **Fundamental Question**                                    |
 | ----------------------------- | ----------------------------------------------------------- |
@@ -19,6 +18,9 @@ Use the scale below to rate your experience. Be honest and specific; this feedba
 #### Critiquing Scale:
 |1 = Strongly Disagree|2 = Disagree| 3 = Neutral |4 = Agree |5 = Strongly Agree|
 |---------------------|------------|-------------|----------|----------------- |
+
+> [!NOTE]
+> **Not all questions will be used during every playtest.** Each playtest has specific requirements and evaluation goals. Only the questions relevant to those requirements should be included in that playtest. For example, a playtest focused on a particular gameplay mechanic will use questions related to that mechanic rather than questions about unrelated aspects of the game. The full survey is intended for a comprehensive evaluation of the game and its overall player experience.
 
 ---
 
