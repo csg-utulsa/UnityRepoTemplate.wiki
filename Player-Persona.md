@@ -1,2 +1,2 @@
-👥 [Game Title] - Player Persona
+# 👥 [Game Title] - Player Persona
 Insert Player Persona Here
