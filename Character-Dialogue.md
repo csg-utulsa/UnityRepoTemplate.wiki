@@ -5,7 +5,8 @@ This page documents the game's dialogue, conversations, and character interactio
 
 Dialogue may include spoken conversations, character interactions, player dialogue choices, branching conversations, and other written exchanges.
 
-For projects with extensive dialogue, use spreadsheets or structured dialogue files to organize and manage individual lines. Use this page as a central index and reference for those resources.
+>[!NOTE]
+> For projects with extensive dialogue, use spreadsheets or structured dialogue files to organize and manage individual lines. Use this page as a central index and reference for those resources.
 
 ---
 
