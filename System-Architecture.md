@@ -54,9 +54,9 @@ The diagram should illustrate:
 - Communication pathways and data flow.
 - External services or frameworks, when applicable.
 
-**Diagram Guidelines:**
 
-Keep the diagram focused on major systems and their relationships. Avoid including every class, method, or individual component. Those details belong in the [Class Diagram](Class-Diagram) and other technical documentation.
+>[!NOTE]
+> Keep the diagram focused on major systems and their relationships. Avoid including every class, method, or individual component. Those details belong in the [Class Diagram](Class-Diagram) and other technical documentation.
 
 ---
 
