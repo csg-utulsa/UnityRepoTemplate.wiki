@@ -190,11 +190,10 @@ Use this section as a high-level overview. The detailed story progression belong
 ## Supporting Documentation
 
 - [Script Treatment](Script-Treatment)
-- [Character Profiles](Character-Profiles)
 - [Scene Breakdown](Scene-Breakdown) 
-- [Player Objectives & Challenges](Player-Objectives-Challenges)
+- [Storyboards](Storyboards)
+- [Character Profiles](Character-Profiles)
 - [Character Dialogue](Character-Dialogue)
-- [Narrative Feedback](Narrative-Feedback) 
 
 ---
 
