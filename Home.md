@@ -71,6 +71,16 @@ Use the sidebar to explore the different aspects of the project.
 | [Level Design](Level-Design) | Documents the structure and layout of the game's levels and environments. Covers spatial organization, navigation, player progression, points of interest, encounters, and the placement of gameplay elements. |
 | [Quest & Puzzle Design](Quest-Puzzle-Document) | Documents the quests and puzzles featured throughout the game, including their objectives, requirements, progression, clues, solutions, and outcomes. Explains how these challenges guide player activity and contribute to the overall gameplay experience. |
 
+### Technical Documentation
+| Document | Purpose |
+|----------|---------|
+| [Technical Brief](Technical-Brief) | Defines the technical requirements and expectations for the project, including the game engine, development tools, controls, performance targets, and required technical systems. |
+| [System Architecture](System-Architecture) | Describes how the game's major systems are organized, how they interact, and how responsibilities are divided across the project. |
+| [Code Structure](Code-Structure) | Documents how the project's code is organized, including namespaces, class categories, and the responsibilities of its primary classes. |
+| [Class Diagram](Class-Diagram) | Provides a visual representation of the project's classes, interfaces, and their relationships. |
+| [Objects & Entities](Objects-Entities) | Documents the major categories of objects and entities in the game world, their responsibilities, shared characteristics, and interactions. |
+| [Dependencies & Integration](Dependencies-Integration) | Lists the software, packages, libraries, frameworks, and resources required for development, along with installation, configuration, compatibility, and integration requirements. |
+
 ### Narrative Design Documentation
 | Document | Description |
 |---|---|
