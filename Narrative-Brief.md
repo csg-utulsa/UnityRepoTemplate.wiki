@@ -1,5 +1,5 @@
 
-# 📖 Narrative Design
+# 📖 Narrative Brief
 
 ## Overview
 
