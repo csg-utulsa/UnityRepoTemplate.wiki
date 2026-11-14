@@ -11,19 +11,19 @@ This section should give readers enough information to understand the project wi
 
 Summarize the game's central idea, intended player experience, and distinguishing features.
 
-For the complete game vision and creative direction, see the [Concept Document](LINK).
+For the complete game vision and creative direction, see the [Concept Document](Concept-Document).
 
 ## Target Audience & Market Opportunity
 
 Summarize the intended audience and explain why the game may appeal to them.
 
-For detailed player profiles and motivations, see [Player Personas](LINK).
+For detailed player profiles and motivations, see [Player Personas](Player-Persona).
 
 ## Competitive Landscape
 
 Summarize the market opportunity and explain how the proposed game compares to existing titles.
 
-For the complete comparison and research, see [Competitive Analysis](LINK).
+For the complete comparison and research, see [Competitive Analysis](Competitive-Analysis).
 
 ## Development Approach
 
