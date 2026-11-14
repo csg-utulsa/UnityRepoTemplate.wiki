@@ -68,12 +68,8 @@ List the spreadsheets, documents, and other resources used to write and organize
 ---
 
 ## Supporting Documentation
-
-- [Narrative Brief](Narrative-Design)
 - [Script Treatment](Script-Treatment)
 - [Characters](Characters)
-- [Scene Breakdown](Scene-Breakdown)
-- [Narrative Feedback](Narrative-Feedback)
 
 ---
 
