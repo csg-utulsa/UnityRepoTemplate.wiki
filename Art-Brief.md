@@ -107,11 +107,13 @@ Examples include:
 
 These supporting documents should expand on the artistic direction established in this brief rather than repeat it.
 
-## Art Direction Guidelines
+---
 
-- Maintain a consistent visual identity throughout the game.
-- Ensure artwork supports the game's concept, atmosphere, and intended player experience.
-- Make important gameplay elements visually recognizable.
-- Use visual references to communicate artistic expectations.
-- Document individual assets and their sources in the Asset Inventory.
-- Keep technical asset creation and implementation details in Art Technical Notes.
+> [!TIP]
+> **Art Design Guidelines**
+> - Maintain a consistent visual identity throughout the game.
+> - Ensure artwork supports the game's concept, atmosphere, and intended player experience.
+> - Make important gameplay elements visually recognizable.
+> - Use visual references to communicate artistic expectations.
+> - Document individual assets and their sources in the Asset Inventory.
+> - Keep technical asset creation and implementation details in Art Technical Notes.
