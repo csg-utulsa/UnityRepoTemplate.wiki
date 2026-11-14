@@ -24,28 +24,14 @@ Use the following tools and technologies to develop, test, and manage the projec
 
 ---
 
-## Required Software & Dependencies
+## Dependencies & Development Setup
 
-Install or use the following software, packages, and provided resources.
+The project requires specific software, packages, libraries, frameworks, and other resources to support development and implementation.
 
-### Development Requirements
+Refer to the **[Dependencies & Integration](Dependencies-Integration)** page for the complete list of required dependencies, version information, installation instructions, configuration requirements, and integration considerations.
 
-- Unity Hub and the required Unity Editor version.
-- Git client (GitHub Desktop recommended).
-- Visual Studio or JetBrains Rider.
-- Modern desktop web browser for testing published builds.
-- [Additional software or development tools, if required.]
+The development team is responsible for ensuring that all required dependencies are installed and configured correctly.
 
-### Unity Packages & Provided Resources
-
-Identify the Unity packages, libraries, frameworks, and provided resources required for the project.
-- **Unity New Input System:** Required for player input.
-- **[Simple Hierarchy Folders](https://github.com/ProfessorAkram/SimpleUnityHierarchyFolder):** Use to organize assets, prefabs, and scripts in the Unity Hierarchy.
-- **[Package / Resource Name]:** [Describe its purpose and how it should be used.]
-- **[Package / Resource Name]:** [Describe its purpose and how it should be used.]
-- **[Package / Resource Name]:** [Describe its purpose and how it should be used.]
-
-Include links to external packages, documentation, repositories, and other resources when applicable.
 
 ---
 
