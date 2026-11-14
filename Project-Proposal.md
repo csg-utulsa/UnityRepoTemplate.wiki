@@ -1,5 +1,5 @@
 
-# 📄 [Game Title] - Project Proposal
+# 💍 [Game Title] - Project Proposal
 
 ## Executive Summary
 
