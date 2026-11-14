@@ -37,6 +37,8 @@ Explain why the project is achievable within the available development time, tea
 
 Describe what the project is expected to accomplish and what the final product should deliver.
 
+---
+
 ## Supporting Documentation
 
 - [Concept Document](LINK)
