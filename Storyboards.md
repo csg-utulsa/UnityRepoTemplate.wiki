@@ -42,12 +42,8 @@ Document important connections to other scenes, objectives, and narrative elemen
 ---
 
 ## Supporting Documentation
-
-- [Scene Breakdown](Scene-Breakdown)
 - [Script Treatment](Script-Treatment)
-- [Characters](Characters)
-- [Player Objectives & Challenges](Player-Objectives-Challenges)
-- [Character Dialogue](Character-Dialogue)
+- [Scene Breakdown](Scene-Breakdown)
 
 ---
 
