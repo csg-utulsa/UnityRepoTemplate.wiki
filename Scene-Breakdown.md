@@ -38,7 +38,7 @@ Include a flowchart or narrative sequence diagram when it helps communicate bran
 ## Supporting Documentation
 
 - [Script Treatment](Script-Treatment)
-  - [Storyboards](Storyboards)
+- [Storyboards](Storyboards)
 
 ---
 
