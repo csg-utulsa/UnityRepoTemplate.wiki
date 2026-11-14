@@ -39,11 +39,14 @@ Think of this as the elevator pitch for your game.
 This wiki serves as the central documentation hub for the game project. It brings together the ideas, designs, technical information, and production details that guide the development process.
 
 Use the sidebar to explore the different aspects of the project.
- - **Game Concept & Vision:** Documentation describing the game's original concept, creative direction, vision, intended audience, and overall player experience.
-- **Game Design:** Documentation covering the gameplay experience, including mechanics, systems, rules, levels, characters, narrative, and user interface design.
-- **Technical Design:** Documentation covering the technical implementation of the game, including architecture, programming systems, tools, frameworks, and development workflows.
-- **Art & Audio:** Documentation describing the game's visual identity, art direction, characters, environments, animation, music, and sound design.
-- **Production & Development:** Documentation tracking the development process, including team responsibilities, milestones, tasks, decisions, and project progress.
+| Documentation Page | Description |
+|---|---|
+| [Concept Document](https://github.com/csg-utulsa/UnityRepoTemplate/wiki/Concept-Document) | Establishes the game's creative vision and foundational concept. Describes the game's premise, genre, core gameplay, intended player experience, and creative direction. |
+| [Player Persona(s)](https://github.com/csg-utulsa/UnityRepoTemplate/wiki/Player-Persona) | Defines representative profiles of the intended players. Identifies their demographics, interests, motivations, preferences, and expectations to help guide game design decisions. |
+| [Competitive Analysis](https://github.com/csg-utulsa/UnityRepoTemplate/wiki/Competitive-Analysis) | Examines comparable games and the broader gaming market to identify industry trends, successful design approaches, strengths, weaknesses, and opportunities for the game to stand out. |
+| [Project Proposal](https://github.com/csg-utulsa/UnityRepoTemplate/wiki/Project-Proposal) | Presents the case for developing the game. Expands on the concept, target market, competitive landscape, development approach, feasibility, and resources needed to complete the project. |
+| [Pitch Deck](https://github.com/csg-utulsa/UnityRepoTemplate/wiki/Pitch-Deck) | Provides access to the visual presentation used to communicate and promote the game's concept, unique features, intended audience, and potential to stakeholders or other interested audiences. |
+| [Project Charter](https://github.com/csg-utulsa/UnityRepoTemplate/wiki/Project-Charter) | Establishes the approved project scope, objectives, deliverables, milestones, team responsibilities, stakeholders, resources, and expectations. Serves as a shared reference for managing the project throughout development. |
 
 ---
 
