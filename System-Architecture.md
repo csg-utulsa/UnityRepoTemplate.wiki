@@ -111,17 +111,13 @@ Identify whether systems communicate through direct references, interfaces or co
 
 ---
 
-## 5. Supporting Technical Documentation
+## Supporting Documentation
 
 Use the following documents to explore individual systems, their implementation, and their relationships in greater detail.
 
-| Document | Purpose |
-|---|---|
-| [Technical Brief](Technical-Brief) | Defines the technical requirements, development standards, tools, platforms, and constraints for the project. |
-| [Class Diagram](Class-Diagram) | Illustrates the relationships between classes, interfaces, inheritance structures, and other object-oriented design elements. |
-| [Objects & Entities](Objects-Entities) | Documents the important game objects and entities, their responsibilities, properties, and interactions. |
-| [System Index](System-Index) | Provides a central catalog of the game's systems, including their purpose, responsibilities, and documentation references. |
-| [Integration Notes](Integration-Notes) | Documents system integration requirements, dependencies, implementation considerations, and coordination between systems. |
+- [Technical Brief](Technical-Brief)
+- [Class Diagram](Class-Diagram)
+- [Objects & Entities](Objects-Entities)
 
 ---
 
