@@ -39,7 +39,7 @@ Think of this as the elevator pitch for your game.
 This wiki serves as the central documentation hub for the game project. It brings together the ideas, designs, technical information, and production details that guide the development process.
 
 Use the sidebar to explore the different aspects of the project.
-| Documentation Page | Description |
+| Document | Description |
 |---|---|
 | [Concept Document](Concept-Document) | Establishes the game's creative vision and foundational concept. Describes the game's premise, genre, core gameplay, intended player experience, and creative direction. |
 | [Player Persona(s)](Player-Persona) | Defines representative profiles of the intended players. Identifies their demographics, interests, motivations, preferences, and expectations to help guide game design decisions. |
@@ -48,7 +48,7 @@ Use the sidebar to explore the different aspects of the project.
 | [Pitch Deck](Pitch-Deck) | Provides access to the visual presentation used to communicate and promote the game's concept, unique features, intended audience, and potential to stakeholders or other interested audiences. |
 | [Project Charter](Project-Charter) | Establishes the approved project scope, objectives, deliverables, milestones, team responsibilities, stakeholders, resources, and expectations. Serves as a shared reference for managing the project throughout development. |
 
-| Documentation Page | Description |
+| Document | Description |
 |---|---|
 | Narrative Design | Establishes the overall narrative direction of the game, including its premise, themes, setting, storytelling approach, and relationship between narrative and gameplay. Serves as the central reference for the game's story. |
 | Script Treatment | Presents the story in a structured narrative format, describing the major events, plot progression, important characters, conflicts, and resolution. Establishes how the story unfolds without requiring a fully written script. |
