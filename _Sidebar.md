@@ -16,19 +16,22 @@
   - [Quest & Puzzle Design](Quest-Puzzle-Document)
 
 #### 📖 Narrative Design
-- [Narrative Brief](Narrative-Design)
-    - [Script Treatment](Script-Treatment)
-    - [Character Profiles](Character-Profiles)
-    - [Scene Breakdown](Scene-Breakdown)
-    - [Player Objectives & Challenges](Player-Objectives-Challenges)
-    - [Character Dialogue](Character-Dialogue)
-    - [Narrative Feedback](Narrative-Feedback)
+- [Narrative Brief](Narrative-Design) 
+- [Script Treatment](Script-Treatment)
+ [Characters](Characters)
+  - [Character Profile - Character Name](Character-Name)
+  - [Character Profile - Character Name](Character-Name)
+  - [Character Profile - Character Name](Character-Name)
+- [Scene Breakdown](Scene-Breakdown)
+- [Player Objectives & Challenges](Player-Objectives-Challenges)
+- [Character Dialogue](Character-Dialogue)
+- [Narrative Feedback](Narrative-Feedback)
 
 #
 
 #### 🏗️ Technical Design
 - [Technical Brief](Technical-Brief)
- - [System Architecture](System-Architecture)
+- [System Architecture](System-Architecture)
     - [Code Structure](Code-Structure)
     - [Class Diagram](Class-Diagram)
     - [Objects & Entities](Objects-Entities)
