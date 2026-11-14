@@ -41,7 +41,7 @@ Describe what the project is expected to accomplish and what the final product s
 
 ## Supporting Documentation
 
-- [Concept Document](LINK)
-- [Player Personas](LINK)
-- [Competitive Analysis](LINK)
-- [Pitch Deck](LINK)
+- [Concept Document](Concept-Document)
+- [Player Persona(s)](Player-Persona)
+- [Competitive Analysis](Competitive-Analysis)
+- [Pitch Deck](Pitch-Deck)
