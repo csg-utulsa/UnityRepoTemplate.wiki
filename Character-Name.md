@@ -65,17 +65,6 @@ Explain what drives the character and what they want to accomplish.
 
 ---
 
-## 🔗 Relationships
-
-Document the character's important relationships with other characters.
-
-| Character | Relationship | Description |
-|-----------|--------------|-------------|
-| [Character Name] | [Relationship Type] | [Describe the nature of their relationship.] |
-| [Character Name] | [Relationship Type] | [Describe the nature of their relationship.] |
-
----
-
 ## 📈 Character Arc & Development
 
 Describe how the character changes throughout the story.
