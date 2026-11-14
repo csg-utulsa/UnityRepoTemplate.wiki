@@ -16,7 +16,7 @@
   - [Quest & Puzzle Design](Quest-Puzzle-Document)
 
 #### 📖 Narrative Design
-- [Narrative Brief](Narrative-Design)
+- [Narrative Brief](Narrative-Brief)
 - [Script Treatment](Script-Treatment)
   - [Scene Breakdown](Scene-Breakdown)
     - [Individual Scene Template](Scene-Template)
