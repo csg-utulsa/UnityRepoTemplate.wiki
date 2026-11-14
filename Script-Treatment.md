@@ -199,11 +199,11 @@ Use this section as a high-level overview. The detailed story progression belong
 
 ---
 
-## Narrative Design Guidelines
-
-- **Establish a clear direction:** The narrative should have a recognizable premise, central conflict, and intended player experience.
-- **Support the gameplay:** The story should complement the mechanics, objectives, and activities players experience.
-- **Maintain consistency:** Characters, settings, themes, and events should remain consistent throughout the game.
-- **Consider player agency:** Determine how much influence players have over the story and make that influence meaningful where applicable.
-- **Show, don't just tell:** Consider how gameplay, environments, visuals, and interactions can communicate narrative information.
-- **Document at the appropriate level:** Keep this page focused on the overall narrative direction. Use supporting documentation for detailed story and character information.
+> [!TIP]
+> **Narrative Design Guidelines**
+> - **Establish a clear direction:** The narrative should have a recognizable premise, central conflict, and intended player experience.
+> - **Support the gameplay:** The story should complement the mechanics, objectives, and activities players experience.
+> - **Maintain consistency:** Characters, settings, themes, and events should remain consistent throughout the game.
+> - **Consider player agency:** Determine how much influence players have over the story and make that influence meaningful where applicable.
+> - **Show, don't just tell:** Consider how gameplay, environments, visuals, and interactions can communicate narrative information.
+> - **Document at the appropriate level:** Keep this page focused on the overall narrative direction. Use supporting documentation for detailed story and character information.
