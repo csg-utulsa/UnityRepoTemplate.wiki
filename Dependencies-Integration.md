@@ -1,72 +1,80 @@
 
 # Dependencies & Integration
 
-This page documents the external dependencies, required tools, libraries, packages, and integration requirements needed to develop, build, and run the project. It serves as a reference for setting up the development environment and ensuring that project components work together correctly.
+This page documents the software, packages, libraries, frameworks, and other resources required to develop and run the game. It also provides installation instructions, configuration details, and integration considerations to help ensure the development environment is set up correctly.
 
 ---
 
-## 📦 Dependencies
+## 📦 Required Software & Dependencies
 
-List the external packages, libraries, plugins, SDKs, frameworks, and services required by the project.
+Install or use the following software, packages, and provided resources required for project development.
 
-| Dependency | Version | Purpose | Source |
-|---|---|---|---|
-| [Dependency Name] | [Version] | [Describe why the dependency is used.] | [Link to source or documentation] |
-| [Dependency Name] | [Version] | [Describe why the dependency is used.] | [Link to source or documentation] |
+### Development Requirements
+
+The following software is required for development and testing:
+
+- **Unity Hub:** Use to install and manage Unity Editor versions.
+- **Unity Editor:** Use the required version specified in the [Technical Brief](Technical-Brief).
+- **Git Client:** Use Git for version control. [GitHub Desktop](https://desktop.github.com/) is recommended.
+- **Visual Studio or JetBrains Rider:** Use for C# scripting and code development.
+- **Modern Desktop Web Browser:** Use to test published builds, including WebGL builds.
+- **[Additional Software or Development Tool]:** [Describe its purpose and how it should be used.]
+
+### Unity Packages & Provided Resources
+
+The following Unity packages, libraries, frameworks, and provided resources are required for the project:
+
+- **Unity New Input System:** Required for player input.
+- **[Simple Hierarchy Folders](https://github.com/ProfessorAkram/SimpleUnityHierarchyFolder):** Use to organize assets, prefabs, and scripts in the Unity Hierarchy.
+- **[Package / Resource Name]:** [Describe its purpose and how it should be used.]
+- **[Package / Resource Name]:** [Describe its purpose and how it should be used.]
+- **[Package / Resource Name]:** [Describe its purpose and how it should be used.]
+
+Include links to external packages, documentation, repositories, and other resources when applicable. Specify required versions when applicable.
 
 ---
 
-## 🛠️ Development Requirements
+## ⚙️ Installation & Configuration
 
-Document the software, tools, and environment requirements needed to work on the project.
+Document any installation, setup, or configuration instructions needed to prepare the development environment.
 
-| Requirement | Version | Purpose / Notes |
-|---|---|---|
-| [Software or Tool] | [Version] | [Describe how it is used or configured.] |
-| [Software or Tool] | [Version] | [Describe how it is used or configured.] |
+### [Dependency or Tool Name]
 
----
+**Version:** [Required version, if applicable]
 
-## ⚙️ Project Configuration
+**Installation:** [Link to installation instructions or describe how to install.]
 
-Document any required project settings, configuration, or setup steps needed for dependencies and integrations to function correctly.
+**Configuration:** [Describe any required project settings, setup steps, or configuration.]
 
-### [Configuration Name]
-
-**Purpose:** Describe what this configuration controls and why it is needed.
-
-**Requirements:**
-- [Required setting or configuration.]
-- [Required setting or configuration.]
-
-**Setup Instructions:**
-1. [Describe the first setup step.]
-2. [Describe the next setup step.]
-3. [Describe how to verify the configuration.]
+*Add sections as needed for dependencies that require additional setup.*
 
 ---
 
 ## 🔗 System Integration
 
-Document important integration requirements between project systems, external dependencies, and third-party services.
+Document important integration requirements between external dependencies, development tools, and the game's systems.
 
 | System / Component | Dependency or Integration | Requirements / Considerations |
-|---|---|---|
-| [System Name] | [Related system, package, or service] | [Describe what is required for integration.] |
-| [System Name] | [Related system, package, or service] | [Describe what is required for integration.] |
+|--------------------|----------------------------|-------------------------------|
+| [System Name] | [Dependency or integrated component] | [Describe how it is used and any integration requirements.] |
+| [System Name] | [Dependency or integrated component] | [Describe how it is used and any integration requirements.] |
 
-Include additional notes when an integration requires specific initialization, configuration, data formats, or communication conventions.
+Consider:
+- Which game systems rely on external packages, libraries, or frameworks?
+- How do external tools or services connect to the project?
+- Are there specific setup steps or configurations required for integration?
+- Are there dependencies between packages or systems that must be considered?
 
 ---
 
 ## ⚠️ Compatibility & Known Issues
 
-Document compatibility requirements, limitations, and known issues that developers should be aware of.
+Document compatibility requirements, limitations, and known issues that may affect development or project functionality.
 
-| Component | Issue / Limitation | Workaround / Resolution |
-|---|---|---|
-| [Component Name] | [Describe the issue or limitation.] | [Describe the workaround or resolution.] |
-| [Component Name] | [Describe the issue or limitation.] | [Describe the workaround or resolution.] |
+| Dependency / Component | Compatibility Requirement or Issue | Notes / Workaround |
+|-------------------------|------------------------------------|--------------------|
+| [Dependency Name] | [Describe version requirements, limitations, or known conflicts.] | [Describe any workaround or additional information.] |
+| [Dependency Name] | [Describe version requirements, limitations, or known conflicts.] | [Describe any workaround or additional information.] |
 
 ---
 
@@ -75,16 +83,16 @@ Document compatibility requirements, limitations, and known issues that develope
 - [Technical Brief](Technical-Brief)
 - [System Architecture](System-Architecture)
 - [Code Structure](Code-Structure)
-- [Class Diagram](Class-Diagram)
+- [Objects & Entities](Objects-Entities)
 
 ---
 
 > [!TIP]
 > **Dependencies & Integration Guidelines**
-> - **Document required dependencies:** Include packages, libraries, plugins, SDKs, and services needed by the project.
-> - **Specify versions:** Record dependency versions to help maintain a consistent development environment.
-> - **Explain configuration:** Document required project settings and setup steps rather than assuming they are already known.
-> - **Identify integration requirements:** Explain important connections and dependencies between systems and external components.
-> - **Record known issues:** Document compatibility concerns, limitations, and workarounds.
-> - **Avoid unnecessary detail:** Focus on requirements that affect development, setup, building, or running the project.
-> - **Keep documentation current:** Update dependency versions and configuration instructions as the project changes.
+> - **Document required dependencies:** List the software, packages, libraries, and resources needed for project development.
+> - **Specify versions:** Include required versions to help team members maintain a consistent development environment.
+> - **Provide installation instructions:** Explain how to obtain, install, and configure dependencies when additional setup is needed.
+> - **Identify integration requirements:** Document how external dependencies connect to the game's systems.
+> - **Record compatibility issues:** Note known limitations, conflicts, or workarounds.
+> - **Avoid duplication:** Refer to the Technical Brief for overall technical requirements and expectations rather than repeating them here.
+> - **Keep documentation current:** Update this page when dependencies, versions, or configuration requirements change.
