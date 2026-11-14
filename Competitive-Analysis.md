@@ -1,5 +1,5 @@
 
-# 🥊 Competitive Analysis
+# 🤼 Competitive Analysis
 
 ## Overview
 
