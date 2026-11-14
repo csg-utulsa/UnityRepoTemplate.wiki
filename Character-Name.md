@@ -93,6 +93,8 @@ Document the character's visual and audio identity. Include references or links 
 - **Clothing & Accessories:** [Describe important clothing, equipment, or accessories.]
 - **Visual References:** [Link or embed concept art, reference images, or model sheets.]
 
+See additional[Character Designs](Character-Designs) requirements.
+
 ### Audio Design
 
 - **Voice & Speech:** [Describe the character's voice, speaking style, and mannerisms.]
