@@ -192,13 +192,12 @@ Use the following pages to expand on specific aspects of the game's narrative.
 
 | Documentation Page | Purpose |
 |---|---|
-| [Script Treatment](LINK) | Detailed summary of the story, major events, plot progression, and resolution. |
-| [Character Bible](LINK) | Character backgrounds, personalities, motivations, relationships, and character arcs. |
-| [Scene Breakdown](LINK) | Individual scenes, sequences, story events, and their narrative purpose. |
-| [Player Objectives & Challenges](LINK) | Narrative objectives, player motivations, conflicts, and challenges. |
-| [Character Dialogue](LINK) | Dialogue scripts, conversations, branching dialogue, and character interactions. |
-| [Narrative Feedback](LINK) | How the game communicates story information and responds to player actions. |
-
+| [Script Treatment](Script-Treatment) | Provides a structured summary of the story, including major events, plot progression, conflicts, and resolution. |
+| [Character Profiles](Character-Profiles) | Documents character backgrounds, personalities, motivations, goals, relationships, and character arcs. |
+| [Scene Breakdown](Scene-Breakdown) | Organizes the narrative into individual scenes, sequences, and story events, describing their purpose and contribution to the story. |
+| [Player Objectives & Challenges](Player-Objectives-Challenges) | Documents narrative objectives, player motivations, conflicts, and challenges throughout the game. |
+| [Character Dialogue](Character-Dialogue) | Documents dialogue scripts, conversations, branching dialogue, and character interactions. |
+| [Narrative Feedback](Narrative-Feedback) | Documents how the game communicates story information and responds to player actions through dialogue, narrative cues, environmental storytelling, and other feedback. |
 ---
 
 ## Narrative Design Guidelines
