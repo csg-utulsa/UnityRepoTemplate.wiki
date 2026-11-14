@@ -1,5 +1,5 @@
 
-# Quest & Puzzle Design
+# 🧭 🧩 Quest & Puzzle Design
 
 ## Overview
 
