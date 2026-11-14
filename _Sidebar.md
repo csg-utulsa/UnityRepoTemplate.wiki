@@ -18,7 +18,7 @@
 #### 📖 Narrative Design
 - [Narrative Brief](Narrative-Design) 
 - [Script Treatment](Script-Treatment)
- [Characters](Characters)
+- [Characters](Characters)
   - [Character Profile - Character Name](Character-Name)
 - [Scene Breakdown](Scene-Breakdown)
 - [Player Objectives & Challenges](Player-Objectives-Challenges)
