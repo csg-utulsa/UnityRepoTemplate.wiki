@@ -82,15 +82,18 @@ Use the sidebar to explore the different aspects of the project.
 | [Dependencies & Integration](Dependencies-Integration) | Lists the software, packages, libraries, frameworks, and resources required for development, along with installation, configuration, compatibility, and integration requirements. |
 
 ### Narrative Design Documentation
-| Document | Description |
-|---|---|
-| [Narrative Design](Narrative-Design) | Establishes the overall narrative direction of the game, including its premise, themes, setting, storytelling approach, and relationship between narrative and gameplay. Serves as the central reference for the game's story. |
-| [Script Treatment](Script-Treatment) | Provides a structured summary of the story, including major events, plot progression, conflicts, and resolution. |
-| [Character Profiles](Character-Profiles) | Documents character backgrounds, personalities, motivations, goals, relationships, and character arcs. |
-| [Scene Breakdown](Scene-Breakdown) | Organizes the narrative into individual scenes, sequences, and story events, describing their purpose and contribution to the story. |
-| [Player Objectives & Challenges](Player-Objectives-Challenges) | Documents narrative objectives, player motivations, conflicts, and challenges throughout the game. |
-| [Character Dialogue](Character-Dialogue) | Documents dialogue scripts, conversations, branching dialogue, and character interactions. |
-| [Narrative Feedback](Narrative-Feedback) | Documents how the game communicates story information and responds to player actions through dialogue, narrative cues, environmental storytelling, and other feedback. |
+
+| Document | Purpose |
+|----------|---------|
+| **[Narrative Brief](Narrative-Brief)** | Establishes the overall storytelling vision, including the narrative premise, setting, themes, tone, storytelling approach, and relationship between the story and gameplay. |
+| **[Script Treatment](Script-Treatment)** | Presents the complete story from beginning to end, outlining the major events, conflicts, character developments, and how the player participates in the narrative. |
+| **[Scene Breakdown](Scene-Breakdown)** | Organizes the story into its major scenes and sequences, identifying what happens, who is involved, where events take place, and how the story progresses. |
+| **[Individual Scene Template](Scene-Template)** | Provides detailed documentation for an individual scene, including its purpose, events, characters, player involvement, and connections to other scenes. |
+| **[Storyboards](Storyboards)** | Visually plans important story moments, scenes, and sequences through sketches or reference images that communicate composition, camera angles, character positioning, and action. |
+| **[Characters](Characters)** | Provides a central index of the game's characters, identifying their narrative roles and important relationships, with links to individual character profiles when additional detail is needed. |
+| **[Character Name Profile](Character-Name)** | Documents an individual character's background, personality, motivations, goals, relationships, development, and relevant visual or audio design details. |
+| **[Character Dialogue](Character-Dialogue)** | Organizes the game's conversations and dialogue, documenting speakers, conversation sequences, player choices, branching paths, and links to the actual dialogue files. |
+
 
 
 ---
