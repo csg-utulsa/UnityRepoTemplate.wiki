@@ -2,9 +2,9 @@
 - [Concept Document](Concept-Document)
 - [Player Persona(s)](Player-Persona)
 - [Competitive Analysis](Competitive-Analysis)
+- [Project Proposal](Project-Proposal)
 - [Pitch Deck](Pitch-Deck)
 - [Project Charter](Project-Charter)
-- [Project Proposal](Project-Proposal)
 
 ---
 
