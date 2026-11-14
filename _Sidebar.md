@@ -35,7 +35,7 @@
 
 #
 
-### 🎨 Creative Direction & Style Guides
+#### 🎨 Creative Direction & Style Guides
 - [Art Brief](Art-Brief)
   - [Art Technical Notes](Art-Technical-Notes)
   - [Characters](Characters)
