@@ -16,11 +16,13 @@
   - [Quest & Puzzle Design](Quest-Puzzle-Document)
 
 #### 📖 Narrative Design
-- [Narrative Brief](Narrative-Brief) 
+- [Narrative Brief](Narrative-Design)
 - [Script Treatment](Script-Treatment)
+  - [Scene Breakdown](Scene-Breakdown)
+    - [Individual Scene Template](Scene-Template)
+  - [Storyboards](Storyboards)
 - [Characters](Characters)
-  - [Character Profile - Character Name](Character-Name)
-- [Scene Breakdown](Scene-Breakdown)
+  - [Character Profiles](Character-Profiles)
 - [Player Objectives & Challenges](Player-Objectives-Challenges)
 - [Character Dialogue](Character-Dialogue)
 - [Narrative Feedback](Narrative-Feedback)
