@@ -39,6 +39,8 @@ Think of this as the elevator pitch for your game.
 This wiki serves as the central documentation hub for the game project. It brings together the ideas, designs, technical information, and production details that guide the development process.
 
 Use the sidebar to explore the different aspects of the project.
+
+### Planning Documentation
 | Document | Description |
 |---|---|
 | [Concept Document](Concept-Document) | Establishes the game's creative vision and foundational concept. Describes the game's premise, genre, core gameplay, intended player experience, and creative direction. |
@@ -48,6 +50,15 @@ Use the sidebar to explore the different aspects of the project.
 | [Pitch Deck](Pitch-Deck) | Provides access to the visual presentation used to communicate and promote the game's concept, unique features, intended audience, and potential to stakeholders or other interested audiences. |
 | [Project Charter](Project-Charter) | Establishes the approved project scope, objectives, deliverables, milestones, team responsibilities, stakeholders, resources, and expectations. Serves as a shared reference for managing the project throughout development. |
 
+### Game Design Documentation 
+| Document| Description |
+|---|---|
+| [Game Brief](Game-Brief) | Defines the game's overall requirements, features, scope, and expectations. Describes the content and functionality the game must include, including its levels, objects, controls, and overall game flow. |
+| [Core Gameplay](Core-Gameplay) | Documents the primary gameplay mechanics, systems, player actions, interactions, and gameplay loops. Explains how the game is played and how its mechanics work together to create the intended player experience. |
+| [Level Design](Level-Design) | Documents the structure and layout of the game's levels and environments. Covers spatial organization, navigation, player progression, points of interest, encounters, and the placement of gameplay elements. |
+| [Quest & Puzzle Design](Quest-Puzzle-Document) | Documents the quests and puzzles featured throughout the game, including their objectives, requirements, progression, clues, solutions, and outcomes. Explains how these challenges guide player activity and contribute to the overall gameplay experience. |
+
+### Narrative Design Documentation
 | Document | Description |
 |---|---|
 | [Narrative Design](Narrative-Design) | Establishes the overall narrative direction of the game, including its premise, themes, setting, storytelling approach, and relationship between narrative and gameplay. Serves as the central reference for the game's story. |
