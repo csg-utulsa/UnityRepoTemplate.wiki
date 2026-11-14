@@ -70,7 +70,7 @@
   - [Art Assets](Art-Assets) 
   - [Audio Assets](Audio-Assets) 
   - [Other Assets](Other-Assets) 
-- [Playtest Survey](Playtesting-Survey)
+- [Playtest Survey](Playtest-Survey)
   - [Playtest Reports](Playtest-Reports)
   - [Bug Tracking](Bug-Tracking)
 - [Builds & Release Notes](Builds-Release-Notes)
