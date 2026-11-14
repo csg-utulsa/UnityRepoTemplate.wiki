@@ -189,9 +189,9 @@ Use this section as a high-level overview. The detailed story progression belong
 
 ## 7. Supporting Narrative Documentation
 
-Use the following pages to expand on specific aspects of the game's narrative.
+Use the following documents to expand on specific aspects of the game's narrative.
 
-| Documentation Page | Purpose |
+| Document | Purpose |
 |---|---|
 | [Script Treatment](Script-Treatment) | Provides a structured summary of the story, including major events, plot progression, conflicts, and resolution. |
 | [Character Profiles](Character-Profiles) | Documents character backgrounds, personalities, motivations, goals, relationships, and character arcs. |
