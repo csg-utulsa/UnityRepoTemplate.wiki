@@ -24,7 +24,7 @@
 - [Characters](Characters)
   - [Character _Name_ Profile](Character-Name)
 - [Character Dialogue](Character-Dialogue)
-- [Narrative Feedback](Narrative-Feedback)
+
 
 #
 
