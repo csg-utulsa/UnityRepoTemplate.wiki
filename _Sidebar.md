@@ -15,6 +15,8 @@
   - [Level Design](Level-Design)
   - [Quest & Puzzle Design](Quest-Puzzle-Document)
   - [Narrative Design](Script-Treatment)
+    - [Script Treatment](Script-Treatment)
+    - [Character Profiles](Character-Profiles)
     - [Scene Breakdown](Scene-Breakdown)
     - [Player Objectives & Challenges](Player-Objectives-Challenges)
     - [Character Dialogue](Character-Dialogue)
