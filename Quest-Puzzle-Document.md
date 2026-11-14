@@ -162,11 +162,11 @@ Use a flowchart when a quest or puzzle sequence contains branching paths, multip
 
 ---
 
-## Design Guidelines
-
-- **Clear Objectives:** Players should understand what they are trying to accomplish, even when the solution is not immediately obvious.
-- **Meaningful Challenges:** Quests and puzzles should support the game's intended experience and provide a reason for players to engage.
-- **Consistent Feedback:** Player actions should produce understandable responses that communicate progress, success, or failure.
-- **Fair Solutions:** Puzzle solutions should be supported by clues, observations, or information available within the game.
-- **Connected Progression:** Document how quests and puzzles affect other objectives, characters, locations, and game systems.
-- **Appropriate Documentation:** Only include sections relevant to the particular quest or puzzle. Not every design requires every field.
+> [!TIP]
+> **Design Guidelines**
+>  - **Clear Objectives:** Players should understand what they are trying to accomplish, even when the solution is not immediately obvious.
+>  - **Meaningful Challenges:** Quests and puzzles should support the game's intended experience and provide a reason for players to engage.
+>  - **Consistent Feedback:** Player actions should produce understandable responses that communicate progress, success, or failure.
+>  - **Fair Solutions:** Puzzle solutions should be supported by clues, observations, or information available within the game.
+>  - **Connected Progression:** Document how quests and puzzles affect other objectives, characters, locations, and game systems.
+>  - **Appropriate Documentation:** Only include sections relevant to the particular quest or puzzle. Not every design requires every field.
