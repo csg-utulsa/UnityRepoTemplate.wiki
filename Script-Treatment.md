@@ -7,7 +7,8 @@ This page establishes the narrative direction of the game, including its premise
 
 It serves as the central reference for the game's story and provides the foundation for developing characters, scenes, dialogue, and narrative experiences.
 
-> **Documentation Note:** This page establishes the overall narrative direction of the game. Detailed story progression, character information, scenes, and dialogue should be documented in their respective pages. As the narrative grows in complexity, consider organizing these documents into separate pages or subpages and linking them here.
+>[!NOTE]
+> This page establishes the overall narrative direction of the game. Detailed story progression, character information, scenes, and dialogue should be documented in their respective pages. As the narrative grows in complexity, consider organizing these documents into separate pages or subpages and linking them here.
 
 ---
 
@@ -182,7 +183,7 @@ Provide a high-level summary of the major narrative stages.
 | Climax | [The major confrontation or turning point] | [What the player must overcome] |
 | Resolution | [How the conflict is resolved] | [What the player experiences or learns] |
 
-Use this section as a high-level overview. The detailed story progression belongs in the [Script Treatment](LINK).
+Use this section as a high-level overview. The detailed story progression belongs in the  [Script Treatment](Script-Treatment).
 
 ---
 
