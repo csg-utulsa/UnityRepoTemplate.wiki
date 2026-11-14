@@ -94,16 +94,10 @@ List important events that shape the narrative and connect the major stages of t
 
 ---
 
-## 🔗 Supporting Narrative Documentation
+## Supporting Documentation
+- [Scene Breakdown](Scene-Breakdown) 
+- [Storyboards](Storyboards)
 
-Use the following pages to document specific narrative elements in greater detail.
-
-- [Narrative Brief](Narrative-Design) — Overall narrative direction, themes, setting, and storytelling approach.
-- [Characters](Characters) — Character index, roles, and relationships, with links to individual character profiles.
-- [Scene Breakdown](Scene-Breakdown) — Individual scenes, sequences, and their narrative purpose.
-- [Player Objectives & Challenges](Player-Objectives-Challenges) — Narrative objectives, player motivations, conflicts, and challenges.
-- [Character Dialogue](Character-Dialogue) — Dialogue scripts, conversations, and branching interactions.
-- [Narrative Feedback](Narrative-Feedback) — How the game communicates narrative information and responds to player actions.
 
 ---
 
