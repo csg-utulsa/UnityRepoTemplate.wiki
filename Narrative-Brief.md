@@ -192,7 +192,7 @@ Use this section as a high-level overview. The detailed story progression belong
 - [Script Treatment](Script-Treatment)
 - [Scene Breakdown](Scene-Breakdown) 
 - [Storyboards](Storyboards)
-- [Character Profiles](Character-Profiles)
+- [Characters](Characters)
 - [Character Dialogue](Character-Dialogue)
 
 ---
