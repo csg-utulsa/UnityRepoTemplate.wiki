@@ -22,6 +22,9 @@ List the major categories of objects and entities in the game. Describe their pu
 | [Category] | [Describe the purpose and role of this entity category.] | [Examples] | [Link to documentation] |
 | [Category] | [Describe the purpose and role of this entity category.] | [Examples] | [Link to documentation] |
 
+> [!NOTE]
+> Individual objects or entities may be documented on separate subpages as their complexity or number increases. Use the Entity Categories table as a central index and link to those pages to keep the documentation organized.
+
 ---
 
 ## ⚙️ Shared Entity Characteristics
