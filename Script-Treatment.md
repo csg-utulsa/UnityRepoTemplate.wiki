@@ -187,18 +187,16 @@ Use this section as a high-level overview. The detailed story progression belong
 
 ---
 
-## 7. Supporting Narrative Documentation
+## Supporting Documentation
 
-Use the following documents to expand on specific aspects of the game's narrative.
+- [Script Treatment](Script-Treatment)
+- [Script Treatment](Script-Treatment)
+- [Character Profiles](Character-Profiles)
+- [Scene Breakdown](Scene-Breakdown) 
+- [Player Objectives & Challenges](Player-Objectives-Challenges)
+- [Character Dialogue](Character-Dialogue)
+- [Narrative Feedback](Narrative-Feedback) 
 
-| Document | Purpose |
-|---|---|
-| [Script Treatment](Script-Treatment) | Provides a structured summary of the story, including major events, plot progression, conflicts, and resolution. |
-| [Character Profiles](Character-Profiles) | Documents character backgrounds, personalities, motivations, goals, relationships, and character arcs. |
-| [Scene Breakdown](Scene-Breakdown) | Organizes the narrative into individual scenes, sequences, and story events, describing their purpose and contribution to the story. |
-| [Player Objectives & Challenges](Player-Objectives-Challenges) | Documents narrative objectives, player motivations, conflicts, and challenges throughout the game. |
-| [Character Dialogue](Character-Dialogue) | Documents dialogue scripts, conversations, branching dialogue, and character interactions. |
-| [Narrative Feedback](Narrative-Feedback) | Documents how the game communicates story information and responds to player actions through dialogue, narrative cues, environmental storytelling, and other feedback. |
 ---
 
 ## Narrative Design Guidelines
