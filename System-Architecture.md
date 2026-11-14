@@ -113,9 +113,9 @@ Identify whether systems communicate through direct references, interfaces or co
 
 ## 5. Supporting Technical Documentation
 
-Use the following pages to explore individual systems, their implementation, and their relationships in greater detail.
+Use the following documents to explore individual systems, their implementation, and their relationships in greater detail.
 
-| Documentation Page | Purpose |
+| Document | Purpose |
 |---|---|
 | [Technical Brief](Technical-Brief) | Defines the technical requirements, development standards, tools, platforms, and constraints for the project. |
 | [Class Diagram](Class-Diagram) | Illustrates the relationships between classes, interfaces, inheritance structures, and other object-oriented design elements. |
