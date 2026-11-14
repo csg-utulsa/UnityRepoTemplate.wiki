@@ -41,13 +41,22 @@ This wiki serves as the central documentation hub for the game project. It bring
 Use the sidebar to explore the different aspects of the project.
 | Documentation Page | Description |
 |---|---|
-| [Concept Document](https://github.com/csg-utulsa/UnityRepoTemplate/wiki/Concept-Document) | Establishes the game's creative vision and foundational concept. Describes the game's premise, genre, core gameplay, intended player experience, and creative direction. |
-| [Player Persona(s)](https://github.com/csg-utulsa/UnityRepoTemplate/wiki/Player-Persona) | Defines representative profiles of the intended players. Identifies their demographics, interests, motivations, preferences, and expectations to help guide game design decisions. |
-| [Competitive Analysis](https://github.com/csg-utulsa/UnityRepoTemplate/wiki/Competitive-Analysis) | Examines comparable games and the broader gaming market to identify industry trends, successful design approaches, strengths, weaknesses, and opportunities for the game to stand out. |
-| [Project Proposal](https://github.com/csg-utulsa/UnityRepoTemplate/wiki/Project-Proposal) | Presents the case for developing the game. Expands on the concept, target market, competitive landscape, development approach, feasibility, and resources needed to complete the project. |
-| [Pitch Deck](https://github.com/csg-utulsa/UnityRepoTemplate/wiki/Pitch-Deck) | Provides access to the visual presentation used to communicate and promote the game's concept, unique features, intended audience, and potential to stakeholders or other interested audiences. |
-| [Project Charter](https://github.com/csg-utulsa/UnityRepoTemplate/wiki/Project-Charter) | Establishes the approved project scope, objectives, deliverables, milestones, team responsibilities, stakeholders, resources, and expectations. Serves as a shared reference for managing the project throughout development. |
+| [Concept Document](Concept-Document) | Establishes the game's creative vision and foundational concept. Describes the game's premise, genre, core gameplay, intended player experience, and creative direction. |
+| [Player Persona(s)](Player-Persona) | Defines representative profiles of the intended players. Identifies their demographics, interests, motivations, preferences, and expectations to help guide game design decisions. |
+| [Competitive Analysis](Competitive-Analysis) | Examines comparable games and the broader gaming market to identify industry trends, successful design approaches, strengths, weaknesses, and opportunities for the game to stand out. |
+| [Project Proposal](Project-Proposal) | Presents the case for developing the game. Expands on the concept, target market, competitive landscape, development approach, feasibility, and resources needed to complete the project. |
+| [Pitch Deck](Pitch-Deck) | Provides access to the visual presentation used to communicate and promote the game's concept, unique features, intended audience, and potential to stakeholders or other interested audiences. |
+| [Project Charter](Project-Charter) | Establishes the approved project scope, objectives, deliverables, milestones, team responsibilities, stakeholders, resources, and expectations. Serves as a shared reference for managing the project throughout development. |
 
+| Documentation Page | Description |
+|---|---|
+| Narrative Design | Establishes the overall narrative direction of the game, including its premise, themes, setting, storytelling approach, and relationship between narrative and gameplay. Serves as the central reference for the game's story. |
+| Script Treatment | Presents the story in a structured narrative format, describing the major events, plot progression, important characters, conflicts, and resolution. Establishes how the story unfolds without requiring a fully written script. |
+| Character Bible | Documents the important characters in the game, including their backgrounds, personalities, motivations, goals, relationships, conflicts, and character arcs. Helps maintain consistency in characterization throughout the game. |
+| Scene Breakdown | Organizes the narrative into individual scenes, sequences, or story events. Describes what happens, which characters are involved, where events occur, and how each scene advances the story. |
+| Player Objectives & Challenges | Documents the player's narrative objectives, motivations, conflicts, and challenges throughout the story. Explains how narrative goals connect to gameplay objectives and player progression. |
+| Character Dialogue (Optional) | Documents written dialogue, conversations, dialogue choices, and character interactions. Includes dialogue scripts, branching conversations, and important narrative exchanges when applicable. |
+| Narrative Feedback | Documents how the game communicates narrative information and responds to player actions. Covers dialogue feedback, narrative cues, environmental storytelling, story progression indicators, and other methods used to keep players informed and engaged. |
 ---
 
 ## 🚀 Project Status & Updates
