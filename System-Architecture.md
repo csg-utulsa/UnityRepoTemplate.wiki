@@ -120,13 +120,12 @@ Use the following documents to explore individual systems, their implementation,
 - [Objects & Entities](Objects-Entities)
 
 ---
-
-## Architecture Guidelines
-
-- **Define clear responsibilities:** Each system should have a well-defined purpose and responsibility.
-- **Manage dependencies:** Avoid unnecessary dependencies and tightly coupled systems.
-- **Use appropriate communication patterns:** Choose direct references, interfaces, events, or other approaches based on the relationship between systems.
-- **Support modularity:** Design systems so they can be developed, tested, and maintained independently where practical.
-- **Document important relationships:** Make dependencies and communication pathways understandable to other developers.
-- **Keep diagrams readable:** Focus on major systems and their relationships rather than implementation-level details.
-- **Keep documentation current:** Update the architecture as systems are introduced, modified, or integrated.
+> [!TIP]
+> **Architecture Guideline**
+> - **Define clear responsibilities:** Each system should have a well-defined purpose and responsibility.
+> - **Manage dependencies:** Avoid unnecessary dependencies and tightly coupled systems.
+> - **Use appropriate communication patterns:** Choose direct references, interfaces, events, or other approaches based on the relationship between systems.
+> - **Support modularity:** Design systems so they can be developed, tested, and maintained independently where practical.
+> - **Document important relationships:** Make dependencies and communication pathways understandable to other developers.
+> - **Keep diagrams readable:** Focus on major systems and their relationships rather than implementation-level details.
+> - **Keep documentation current:** Update the architecture as systems are introduced, modified, or integrated.
