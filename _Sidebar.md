@@ -23,7 +23,6 @@
   - [Storyboards](Storyboards)
 - [Characters](Characters)
   - [Character _Name_ Profile](Character-Name)
-- [Player Objectives & Challenges](Player-Objectives-Challenges)
 - [Character Dialogue](Character-Dialogue)
 - [Narrative Feedback](Narrative-Feedback)
 
