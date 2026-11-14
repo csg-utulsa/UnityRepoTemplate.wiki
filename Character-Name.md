@@ -103,6 +103,7 @@ Document the character's visual and audio identity. Include references or links 
 
 ## Supporting Documentation
 - [Characters](Characters)
+- [Character Designs](Character-Designs)
 - [Character Dialogue](Character-Dialogue)
 
 ---
