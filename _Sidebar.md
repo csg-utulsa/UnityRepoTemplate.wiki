@@ -14,7 +14,7 @@
   - [Core Gameplay](Core-Gameplay)
   - [Level Design](Level-Design)
   - [Quest & Puzzle Design](Quest-Puzzle-Document)
-  - [Narrative Design](Script-Treatment)
+  - [Narrative Design](Narrative-Design)
     - [Script Treatment](Script-Treatment)
     - [Character Profiles](Character-Profiles)
     - [Scene Breakdown](Scene-Breakdown)
