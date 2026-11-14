@@ -30,8 +30,7 @@
     - [Code Structure](Code-Structure)
     - [Class Diagram](Class-Diagram)
     - [Objects & Entities](Objects-Entities)
-- [System Index](System-Index)
-- [Integration Notes](Integration-Notes)
+- [Dependencies & Integration](Dependencies-Integration)
 
 #
 
