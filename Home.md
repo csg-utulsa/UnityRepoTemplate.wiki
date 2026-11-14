@@ -34,6 +34,19 @@ Think of this as the elevator pitch for your game.
 | **Development Team** | [Team member 1] <br> [Team member 2] <br> [Team member 3] <br> [Team member 4] <br> [Team member 5] |
 | **Development Status** | [Current development stage] |
 
+---
+
+## 🚀 Project Status & Updates
+
+Use this section to highlight important development milestones, recent progress, and significant changes to the project.
+
+| Date | Update |
+|:---|:---|
+| [MM/DD/YYYY] | [Describe an important milestone or development update.] |
+| [MM/DD/YYYY] | [Describe an important milestone or development update.] |
+
+---
+
 ## 📚 Project Documentation
 
 This wiki serves as the central documentation hub for the game project. It brings together the ideas, designs, technical information, and production details that guide the development process.
@@ -68,16 +81,7 @@ Use the sidebar to explore the different aspects of the project.
 | [Player Objectives & Challenges](Player-Objectives-Challenges) | Documents narrative objectives, player motivations, conflicts, and challenges throughout the game. |
 | [Character Dialogue](Character-Dialogue) | Documents dialogue scripts, conversations, branching dialogue, and character interactions. |
 | [Narrative Feedback](Narrative-Feedback) | Documents how the game communicates story information and responds to player actions through dialogue, narrative cues, environmental storytelling, and other feedback. |
----
 
-## 🚀 Project Status & Updates
-
-Use this section to highlight important development milestones, recent progress, and significant changes to the project.
-
-| Date | Update |
-|:---|:---|
-| [MM/DD/YYYY] | [Describe an important milestone or development update.] |
-| [MM/DD/YYYY] | [Describe an important milestone or development update.] |
 
 ---
 
