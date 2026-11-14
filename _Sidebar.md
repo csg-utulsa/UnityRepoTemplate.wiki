@@ -38,7 +38,7 @@
 
 #
 
-#### 🎨 Creative Direction & Style Guides
+#### 🎨 Art Direction
 - [Art Brief](Art-Brief)
   - [Art Technical Notes](Art-Technical-Notes)
   - [Character Designs](Character-Designs)
@@ -50,6 +50,8 @@
   - [Typography](Typography)
   - [Layout Grids](Layout-Grids)
   - [Usage](Usage)
+
+#### 🎶 Audio Design
 - [Audio Brief](Audio-Brief)
   - [Audio Technical Notes](Audio-Technical-Notes)
   - [Audio Game Atmosphere](Audio-Game-Atmosphere)
