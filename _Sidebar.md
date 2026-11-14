@@ -27,9 +27,9 @@
 #### 🏗️ Technical Design
 - [Technical Brief](Technical-Brief)
  - [System Architecture](System-Architecture)
+    - [Code Structure](Code-Structure)
     - [Class Diagram](Class-Diagram)
-  - [Objects & Entities](Objects-Entities)
-     - [Items](Item-System)
+    - [Objects & Entities](Objects-Entities)
 - [System Index](System-Index)
 - [Integration Notes](Integration-Notes)
 
