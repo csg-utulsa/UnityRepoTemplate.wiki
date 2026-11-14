@@ -37,12 +37,8 @@ Include a flowchart or narrative sequence diagram when it helps communicate bran
 
 ## Supporting Documentation
 
-- [Narrative Brief](Narrative-Design)
 - [Script Treatment](Script-Treatment)
-- [Characters](Characters)
-- [Player Objectives & Challenges](Player-Objectives-Challenges)
-- [Character Dialogue](Character-Dialogue)
-- [Narrative Feedback](Narrative-Feedback)
+  - [Storyboards](Storyboards)
 
 ---
 
