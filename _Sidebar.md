@@ -40,7 +40,7 @@
 #### 🎨 Creative Direction & Style Guides
 - [Art Brief](Art-Brief)
   - [Art Technical Notes](Art-Technical-Notes)
-  - [Characters](Characters)
+  - [Character Designs](Character-Designs)
   - [Environments](Environments)
   - [Color & Lighting](Color-Lights)
   - [Animation & Effects](Animation-Effects)
