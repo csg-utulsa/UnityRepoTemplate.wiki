@@ -167,7 +167,7 @@ Consider:
 
 ---
 
-## 5. Design Opportunities & Decisions
+## 5. Market Opportunities
 
 Use your research to identify opportunities for your game and determine how those findings should influence its design.
 
